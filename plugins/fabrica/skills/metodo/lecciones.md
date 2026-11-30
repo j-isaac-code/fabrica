@@ -19,6 +19,7 @@ Para agregar una: `/aprender`. Para depurar: `/consolidar`.
 
 ## Datos
 
+- **Datos reales que se cuelan en issues y tests** (2026-11). Al escribir tests del sanitizador se copiaron, tal cual, una contraseña temporal y códigos de acceso que venían en el hilo de un ticket; también iban en el texto del issue. El modo auto lo frenó antes de publicarlos. Regla: lo que viene de tickets, correos o bases reales no va a issues, PRs, commits ni tests; se usan datos inventados con la misma forma. Los volcados de revisión, con datos reales, quedan en el scratchpad y se borran al terminar.
 - **Una sola implementación de cada consulta** (2026-10). Tener el código duplicado por motor de base de datos divergió, y dos bases vivas en producción se desfasaron semanas sin que nadie lo notara. Regla: una capa de datos (p. ej. un query builder), un solo motor en producción, y tests también contra el motor de producción antes del merge.
 
 ## GitHub
